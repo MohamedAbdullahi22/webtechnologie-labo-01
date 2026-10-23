@@ -943,3 +943,4 @@
 {"ts":"2026-10-22T18:48:52.001Z","session":"20261022-175413","kind":"http_request","data":{"method":"GET","path":"/address/index.html","status":304,"duration_ms":1}}
 {"ts":"2026-10-22T18:48:52.015Z","session":"20261022-175413","kind":"ws_disconnect","data":{"client_id":"c178"}}
 {"ts":"2026-10-22T18:48:52.066Z","session":"20261022-175413","kind":"ws_connect","data":{"client_id":"c179","url":"http://localhost:5500/address/index.html","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36 Edg/155.0.0.0","viewport":[1156,607]}}
+{"ts":"2026-10-22T18:50:31.001Z","session":"20261022-175413","kind":"ws_disconnect","data":{"client_id":"c179"}}
